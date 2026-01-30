@@ -1,0 +1,695 @@
+[
+    {
+        "id": 1,
+        "arabic": "الرَّحْمَنُ",
+        "transliteration": "Ar-Rahman",
+        "meaning": "Le Tout Miséricordieux",
+        "description": "Ce nom désigne la miséricorde d'Allah qui englobe toute la création. Ar-Rahman est celui dont la miséricorde est vaste et s'étend à tous les êtres, croyants et non-croyants."
+    },
+    {
+        "id": 2,
+        "arabic": "الرَّحِيمُ",
+        "transliteration": "Ar-Rahim",
+        "meaning": "Le Très Miséricordieux",
+        "description": "Ar-Rahim désigne la miséricorde spéciale d'Allah réservée aux croyants. C'est une miséricorde continue et permanente envers ceux qui croient et font le bien."
+    },
+    {
+        "id": 3,
+        "arabic": "الْمَلِكُ",
+        "transliteration": "Al-Malik",
+        "meaning": "Le Souverain",
+        "description": "Al-Malik signifie que Allah est le Roi absolu et le Maître de toute chose. Son royaume englobe les cieux, la terre et tout ce qui existe."
+    },
+    {
+        "id": 4,
+        "arabic": "الْقُدُّوسُ",
+        "transliteration": "Al-Quddus",
+        "meaning": "Le Saint",
+        "description": "Al-Quddus signifie le Pur, Celui qui est exempt de tout défaut et de toute imperfection. Allah est sanctifié au-dessus de toute description qui ne Lui convient pas."
+    },
+    {
+        "id": 5,
+        "arabic": "السَّلاَمُ",
+        "transliteration": "As-Salam",
+        "meaning": "La Paix",
+        "description": "As-Salam est Celui qui est la source de toute paix et sécurité. Il accorde la paix à Ses serviteurs et les protège de tout mal."
+    },
+    {
+        "id": 6,
+        "arabic": "الْمُؤْمِنُ",
+        "transliteration": "Al-Mu'min",
+        "meaning": "La Sauvegarde",
+        "description": "Al-Mu'min est Celui qui confirme la foi de Ses serviteurs et leur accorde la sécurité. Il protège ceux qui croient en Lui."
+    },
+    {
+        "id": 7,
+        "arabic": "الْمُهَيْمِنُ",
+        "transliteration": "Al-Muhaymin",
+        "meaning": "Le Protecteur",
+        "description": "Al-Muhaymin est le Gardien et le Surveillant de toute chose. Rien n'échappe à Sa connaissance et à Sa protection."
+    },
+    {
+        "id": 8,
+        "arabic": "الْعَزِيزُ",
+        "transliteration": "Al-Aziz",
+        "meaning": "Le Tout Puissant",
+        "description": "Al-Aziz désigne Celui dont la puissance est invincible et qui ne peut être vaincu. Il est le Dominant sur toute chose."
+    },
+    {
+        "id": 9,
+        "arabic": "الْجَبَّارُ",
+        "transliteration": "Al-Jabbar",
+        "meaning": "Le Contraignant",
+        "description": "Al-Jabbar est Celui qui répare les cœurs brisés et réforme les affaires de Ses serviteurs. Il est aussi Celui dont la volonté s'impose sur tout."
+    },
+    {
+        "id": 10,
+        "arabic": "الْمُتَكَبِّرُ",
+        "transliteration": "Al-Mutakabbir",
+        "meaning": "Le Majestueux",
+        "description": "Al-Mutakabbir est Celui qui possède la grandeur absolue. Seul Allah mérite cet attribut de majesté suprême."
+    },
+    {
+        "id": 11,
+        "arabic": "الْخَالِقُ",
+        "transliteration": "Al-Khaliq",
+        "meaning": "Le Créateur",
+        "description": "Al-Khaliq est Celui qui crée à partir du néant. Il est l'origine de toute existence et donne l'être à ce qui n'existait pas."
+    },
+    {
+        "id": 12,
+        "arabic": "الْبَارِئُ",
+        "transliteration": "Al-Bari",
+        "meaning": "Le Producteur",
+        "description": "Al-Bari est Celui qui donne forme aux créatures de manière parfaite et les distingue les unes des autres."
+    },
+    {
+        "id": 13,
+        "arabic": "الْمُصَوِّرُ",
+        "transliteration": "Al-Musawwir",
+        "meaning": "Le Façonneur",
+        "description": "Al-Musawwir est Celui qui donne à chaque créature sa forme unique. Il façonne chaque être avec sagesse et perfection."
+    },
+    {
+        "id": 14,
+        "arabic": "الْغَفَّارُ",
+        "transliteration": "Al-Ghaffar",
+        "meaning": "Le Grand Pardonneur",
+        "description": "Al-Ghaffar pardonne les péchés de Ses serviteurs de façon répétée et abondante. Son pardon est illimité pour ceux qui se repentent."
+    },
+    {
+        "id": 15,
+        "arabic": "الْقَهَّارُ",
+        "transliteration": "Al-Qahhar",
+        "meaning": "Le Dominateur Suprême",
+        "description": "Al-Qahhar est Celui qui domine sur toute la création. Rien ne peut résister à Sa volonté et à Son pouvoir."
+    },
+    {
+        "id": 16,
+        "arabic": "الْوَهَّابُ",
+        "transliteration": "Al-Wahhab",
+        "meaning": "Le Tout Généreux",
+        "description": "Al-Wahhab est Celui qui donne sans compter et sans attendre de contrepartie. Ses dons sont gratuits et abondants."
+    },
+    {
+        "id": 17,
+        "arabic": "الرَّزَّاقُ",
+        "transliteration": "Ar-Razzaq",
+        "meaning": "Le Pourvoyeur",
+        "description": "Ar-Razzaq est Celui qui fournit la subsistance à toutes les créatures. Il pourvoit aux besoins de chacun selon Sa sagesse."
+    },
+    {
+        "id": 18,
+        "arabic": "الْفَتَّاحُ",
+        "transliteration": "Al-Fattah",
+        "meaning": "L'Ouvreur",
+        "description": "Al-Fattah ouvre les portes de la miséricorde, de la subsistance et du succès. Il lève les difficultés et facilite les affaires."
+    },
+    {
+        "id": 19,
+        "arabic": "الْعَلِيمُ",
+        "transliteration": "Al-'Alim",
+        "meaning": "L'Omniscient",
+        "description": "Al-'Alim possède la connaissance absolue de toute chose, passée, présente et future. Rien ne Lui échappe."
+    },
+    {
+        "id": 20,
+        "arabic": "الْقَابِضُ",
+        "transliteration": "Al-Qabid",
+        "meaning": "Celui qui retient",
+        "description": "Al-Qabid est Celui qui retient et restreint selon Sa sagesse. Il peut resserrer la subsistance comme épreuve ou comme protection."
+    },
+    {
+        "id": 21,
+        "arabic": "الْبَاسِطُ",
+        "transliteration": "Al-Basit",
+        "meaning": "Celui qui étend",
+        "description": "Al-Basit est Celui qui étend Ses bienfaits et élargit la subsistance. Il accorde l'abondance à qui Il veut."
+    },
+    {
+        "id": 22,
+        "arabic": "الْخَافِضُ",
+        "transliteration": "Al-Khafid",
+        "meaning": "Celui qui abaisse",
+        "description": "Al-Khafid abaisse les orgueilleux et les tyrans. Il humilie ceux qui se rebellent contre Sa volonté."
+    },
+    {
+        "id": 23,
+        "arabic": "الرَّافِعُ",
+        "transliteration": "Ar-Rafi",
+        "meaning": "Celui qui élève",
+        "description": "Ar-Rafi est Celui qui élève en rang et en honneur. Il accorde la dignité à Ses serviteurs pieux."
+    },
+    {
+        "id": 24,
+        "arabic": "الْمُعِزُّ",
+        "transliteration": "Al-Mu'izz",
+        "meaning": "Celui qui rend puissant",
+        "description": "Al-Mu'izz accorde la puissance et l'honneur à qui Il veut. La vraie gloire vient uniquement de Lui."
+    },
+    {
+        "id": 25,
+        "arabic": "الْمُذِلُّ",
+        "transliteration": "Al-Mudhill",
+        "meaning": "Celui qui humilie",
+        "description": "Al-Mudhill humilie les arrogants et retire l'honneur à ceux qui le méritent. Nul ne peut résister à Sa volonté."
+    },
+    {
+        "id": 26,
+        "arabic": "السَّمِيعُ",
+        "transliteration": "As-Sami",
+        "meaning": "L'Audient",
+        "description": "As-Sami entend toutes les voix et tous les sons, du plus fort au plus faible. Aucune invocation ne Lui échappe."
+    },
+    {
+        "id": 27,
+        "arabic": "الْبَصِيرُ",
+        "transliteration": "Al-Basir",
+        "meaning": "Le Clairvoyant",
+        "description": "Al-Basir voit toute chose, visible et invisible. Rien n'échappe à Son regard, ni le plus petit atome."
+    },
+    {
+        "id": 28,
+        "arabic": "الْحَكَمُ",
+        "transliteration": "Al-Hakam",
+        "meaning": "Le Juge",
+        "description": "Al-Hakam est le Juge suprême dont le jugement est parfait et juste. Il tranche entre Ses serviteurs avec équité."
+    },
+    {
+        "id": 29,
+        "arabic": "الْعَدْلُ",
+        "transliteration": "Al-'Adl",
+        "meaning": "Le Juste",
+        "description": "Al-'Adl est la justice même. Il ne fait aucune injustice à Ses serviteurs et donne à chacun ce qu'il mérite."
+    },
+    {
+        "id": 30,
+        "arabic": "اللَّطِيفُ",
+        "transliteration": "Al-Latif",
+        "meaning": "Le Subtil",
+        "description": "Al-Latif connaît les détails les plus subtils et accorde Ses bienfaits de manières imperceptibles et douces."
+    },
+    {
+        "id": 31,
+        "arabic": "الْخَبِيرُ",
+        "transliteration": "Al-Khabir",
+        "meaning": "Le Bien-Informé",
+        "description": "Al-Khabir est parfaitement informé de toute chose, des secrets les plus cachés et des intentions les plus profondes."
+    },
+    {
+        "id": 32,
+        "arabic": "الْحَلِيمُ",
+        "transliteration": "Al-Halim",
+        "meaning": "Le Clément",
+        "description": "Al-Halim ne se précipite pas pour punir malgré les péchés des serviteurs. Sa clémence leur laisse le temps de se repentir."
+    },
+    {
+        "id": 33,
+        "arabic": "الْعَظِيمُ",
+        "transliteration": "Al-'Azim",
+        "meaning": "L'Immense",
+        "description": "Al-'Azim possède une grandeur incomparable. Rien dans la création ne peut être comparé à Sa majesté."
+    },
+    {
+        "id": 34,
+        "arabic": "الْغَفُورُ",
+        "transliteration": "Al-Ghafur",
+        "meaning": "Le Pardonneur",
+        "description": "Al-Ghafur pardonne les péchés en les couvrant. Il efface les fautes de ceux qui cherchent Son pardon sincèrement."
+    },
+    {
+        "id": 35,
+        "arabic": "الشَّكُورُ",
+        "transliteration": "Ash-Shakur",
+        "meaning": "Le Très Reconnaissant",
+        "description": "Ash-Shakur récompense généreusement même les petits actes de bien. Sa gratitude envers Ses serviteurs est immense."
+    },
+    {
+        "id": 36,
+        "arabic": "الْعَلِيُّ",
+        "transliteration": "Al-'Ali",
+        "meaning": "Le Très Haut",
+        "description": "Al-'Ali est au-dessus de toute Sa création par Son essence, Ses attributs et Son pouvoir."
+    },
+    {
+        "id": 37,
+        "arabic": "الْكَبِيرُ",
+        "transliteration": "Al-Kabir",
+        "meaning": "Le Grand",
+        "description": "Al-Kabir possède la plus grande grandeur. Il est plus grand que tout ce que l'on peut imaginer."
+    },
+    {
+        "id": 38,
+        "arabic": "الْحَفِيظُ",
+        "transliteration": "Al-Hafiz",
+        "meaning": "Le Gardien",
+        "description": "Al-Hafiz préserve et protège toute chose. Il garde la création et n'oublie jamais rien."
+    },
+    {
+        "id": 39,
+        "arabic": "الْمُقِيتُ",
+        "transliteration": "Al-Muqit",
+        "meaning": "Le Nourricier",
+        "description": "Al-Muqit nourrit toutes les créatures et leur donne ce dont elles ont besoin pour subsister."
+    },
+    {
+        "id": 40,
+        "arabic": "الْحَسِيبُ",
+        "transliteration": "Al-Hasib",
+        "meaning": "Celui qui tient les comptes",
+        "description": "Al-Hasib compte et enregistre toutes les actions. Il suffit comme garant et comme juge pour Ses serviteurs."
+    },
+    {
+        "id": 41,
+        "arabic": "الْجَلِيلُ",
+        "transliteration": "Al-Jalil",
+        "meaning": "Le Majestueux",
+        "description": "Al-Jalil possède les attributs de gloire et de grandeur. Sa majesté inspire respect et révérence."
+    },
+    {
+        "id": 42,
+        "arabic": "الْكَرِيمُ",
+        "transliteration": "Al-Karim",
+        "meaning": "Le Tout Généreux",
+        "description": "Al-Karim est d'une générosité illimitée. Il donne avant même qu'on Le demande et pardonne les fautes."
+    },
+    {
+        "id": 43,
+        "arabic": "الرَّقِيبُ",
+        "transliteration": "Ar-Raqib",
+        "meaning": "L'Observateur",
+        "description": "Ar-Raqib observe toute chose à chaque instant. Rien n'échappe à Sa surveillance, pas même les pensées secrètes."
+    },
+    {
+        "id": 44,
+        "arabic": "الْمُجِيبُ",
+        "transliteration": "Al-Mujib",
+        "meaning": "Celui qui exauce",
+        "description": "Al-Mujib répond aux invocations de Ses serviteurs. Il exauce les prières selon Sa sagesse."
+    },
+    {
+        "id": 45,
+        "arabic": "الْوَاسِعُ",
+        "transliteration": "Al-Wasi'",
+        "meaning": "Le Vaste",
+        "description": "Al-Wasi' est vaste dans Sa miséricorde, Sa connaissance et Ses bienfaits. Ses attributs n'ont pas de limites."
+    },
+    {
+        "id": 46,
+        "arabic": "الْحَكِيمُ",
+        "transliteration": "Al-Hakim",
+        "meaning": "Le Sage",
+        "description": "Al-Hakim fait toute chose avec sagesse parfaite. Chaque décision divine a une raison, même si elle nous échappe."
+    },
+    {
+        "id": 47,
+        "arabic": "الْوَدُودُ",
+        "transliteration": "Al-Wadud",
+        "meaning": "Le Tout Affectueux",
+        "description": "Al-Wadud aime Ses serviteurs pieux et est aimé par eux. Son amour pour Ses créatures est immense."
+    },
+    {
+        "id": 48,
+        "arabic": "الْمَجِيدُ",
+        "transliteration": "Al-Majid",
+        "meaning": "Le Très Glorieux",
+        "description": "Al-Majid possède une gloire parfaite et une noblesse absolue. Il est digne de toute louange et honneur."
+    },
+    {
+        "id": 49,
+        "arabic": "الْبَاعِثُ",
+        "transliteration": "Al-Ba'ith",
+        "meaning": "Le Résurrecteur",
+        "description": "Al-Ba'ith ressuscitera toutes les créatures le Jour du Jugement. Il réveille les morts de leurs tombes."
+    },
+    {
+        "id": 50,
+        "arabic": "الشَّهِيدُ",
+        "transliteration": "Ash-Shahid",
+        "meaning": "Le Témoin",
+        "description": "Ash-Shahid est témoin de toute chose. Rien ne Lui est caché, et Il témoignera de tout le Jour du Jugement."
+    },
+    {
+        "id": 51,
+        "arabic": "الْحَقُّ",
+        "transliteration": "Al-Haqq",
+        "meaning": "Le Vrai",
+        "description": "Al-Haqq est la Vérité absolue. Son existence est certaine et tout ce qui vient de Lui est vérité."
+    },
+    {
+        "id": 52,
+        "arabic": "الْوَكِيلُ",
+        "transliteration": "Al-Wakil",
+        "meaning": "Le Garant",
+        "description": "Al-Wakil est Celui à qui on peut confier toutes ses affaires. Il gère les affaires de ceux qui Lui font confiance."
+    },
+    {
+        "id": 53,
+        "arabic": "الْقَوِيُّ",
+        "transliteration": "Al-Qawi",
+        "meaning": "Le Fort",
+        "description": "Al-Qawi possède une force parfaite et illimitée. Aucune créature ne peut Le vaincre ou Lui résister."
+    },
+    {
+        "id": 54,
+        "arabic": "الْمَتِينُ",
+        "transliteration": "Al-Matin",
+        "meaning": "Le Robuste",
+        "description": "Al-Matin est d'une solidité parfaite. Sa force n'est jamais diminuée et ne connaît aucune faiblesse."
+    },
+    {
+        "id": 55,
+        "arabic": "الْوَلِيُّ",
+        "transliteration": "Al-Wali",
+        "meaning": "Le Protecteur",
+        "description": "Al-Wali est l'Ami et le Protecteur des croyants. Il les aide et les soutient dans leurs épreuves."
+    },
+    {
+        "id": 56,
+        "arabic": "الْحَمِيدُ",
+        "transliteration": "Al-Hamid",
+        "meaning": "Le Digne de Louanges",
+        "description": "Al-Hamid mérite toutes les louanges par Ses attributs parfaits et Ses bienfaits envers Ses créatures."
+    },
+    {
+        "id": 57,
+        "arabic": "الْمُحْصِي",
+        "transliteration": "Al-Muhsi",
+        "meaning": "Celui qui dénombre",
+        "description": "Al-Muhsi connaît le nombre exact de toute chose. Rien n'échappe à Son comptage précis."
+    },
+    {
+        "id": 58,
+        "arabic": "الْمُبْدِئُ",
+        "transliteration": "Al-Mubdi",
+        "meaning": "Celui qui commence",
+        "description": "Al-Mubdi initie la création à partir de rien. Il est l'origine de toute existence."
+    },
+    {
+        "id": 59,
+        "arabic": "الْمُعِيدُ",
+        "transliteration": "Al-Mu'id",
+        "meaning": "Celui qui répète",
+        "description": "Al-Mu'id ramènera les créatures à la vie après leur mort. La résurrection Lui est facile."
+    },
+    {
+        "id": 60,
+        "arabic": "الْمُحْيِي",
+        "transliteration": "Al-Muhyi",
+        "meaning": "Celui qui donne la vie",
+        "description": "Al-Muhyi donne la vie à toute créature. Il fait vivre les cœurs par la foi et les corps par les âmes."
+    },
+    {
+        "id": 61,
+        "arabic": "الْمُمِيتُ",
+        "transliteration": "Al-Mumit",
+        "meaning": "Celui qui donne la mort",
+        "description": "Al-Mumit fait mourir toute créature vivante au terme fixé. La mort est entre Ses mains."
+    },
+    {
+        "id": 62,
+        "arabic": "الْحَيُّ",
+        "transliteration": "Al-Hayy",
+        "meaning": "Le Vivant",
+        "description": "Al-Hayy est le Vivant éternel. Sa vie n'a ni commencement ni fin, contrairement aux créatures."
+    },
+    {
+        "id": 63,
+        "arabic": "الْقَيُّومُ",
+        "transliteration": "Al-Qayyum",
+        "meaning": "Le Subsistant par soi-même",
+        "description": "Al-Qayyum subsiste par Lui-même et fait subsister toute la création. Tout dépend de Lui."
+    },
+    {
+        "id": 64,
+        "arabic": "الْوَاجِدُ",
+        "transliteration": "Al-Wajid",
+        "meaning": "L'Opulent",
+        "description": "Al-Wajid possède tout et n'a besoin de rien. Toutes les richesses sont entre Ses mains."
+    },
+    {
+        "id": 65,
+        "arabic": "الْمَاجِدُ",
+        "transliteration": "Al-Majid",
+        "meaning": "Le Noble",
+        "description": "Al-Majid est d'une noblesse parfaite, combinant grandeur et générosité dans Ses attributs."
+    },
+    {
+        "id": 66,
+        "arabic": "الْوَاحِدُ",
+        "transliteration": "Al-Wahid",
+        "meaning": "L'Unique",
+        "description": "Al-Wahid est Un, sans associé ni égal. Il n'y a pas de divinité digne d'adoration à part Lui."
+    },
+    {
+        "id": 67,
+        "arabic": "الأَحَدُ",
+        "transliteration": "Al-Ahad",
+        "meaning": "L'Un",
+        "description": "Al-Ahad est l'Un absolu, indivisible. Rien ne Lui ressemble et Il n'a pas de semblable."
+    },
+    {
+        "id": 68,
+        "arabic": "الصَّمَدُ",
+        "transliteration": "As-Samad",
+        "meaning": "L'Absolu",
+        "description": "As-Samad est Celui vers qui tous se tournent pour leurs besoins. Il n'a besoin de personne."
+    },
+    {
+        "id": 69,
+        "arabic": "الْقَادِرُ",
+        "transliteration": "Al-Qadir",
+        "meaning": "Le Puissant",
+        "description": "Al-Qadir a le pouvoir absolu sur toute chose. Rien ne Lui est impossible."
+    },
+    {
+        "id": 70,
+        "arabic": "الْمُقْتَدِرُ",
+        "transliteration": "Al-Muqtadir",
+        "meaning": "Le Détenteur du Pouvoir",
+        "description": "Al-Muqtadir exerce Son pouvoir parfait sur toute la création. Sa capacité est illimitée."
+    },
+    {
+        "id": 71,
+        "arabic": "الْمُقَدِّمُ",
+        "transliteration": "Al-Muqaddim",
+        "meaning": "Celui qui met en avant",
+        "description": "Al-Muqaddim avance ce qu'Il veut en rang ou en temps selon Sa sagesse parfaite."
+    },
+    {
+        "id": 72,
+        "arabic": "الْمُؤَخِّرُ",
+        "transliteration": "Al-Mu'akhkhir",
+        "meaning": "Celui qui retarde",
+        "description": "Al-Mu'akhkhir retarde ce qu'Il veut en rang ou en temps. Il place chaque chose à sa juste place."
+    },
+    {
+        "id": 73,
+        "arabic": "الأَوَّلُ",
+        "transliteration": "Al-Awwal",
+        "meaning": "Le Premier",
+        "description": "Al-Awwal est le Premier sans commencement. Rien n'existait avant Lui."
+    },
+    {
+        "id": 74,
+        "arabic": "الآخِرُ",
+        "transliteration": "Al-Akhir",
+        "meaning": "Le Dernier",
+        "description": "Al-Akhir est le Dernier sans fin. Il restera après la disparition de toute la création."
+    },
+    {
+        "id": 75,
+        "arabic": "الظَّاهِرُ",
+        "transliteration": "Az-Zahir",
+        "meaning": "L'Apparent",
+        "description": "Az-Zahir est l'Apparent par Ses signes et Ses preuves. Ses attributs sont manifestes."
+    },
+    {
+        "id": 76,
+        "arabic": "الْبَاطِنُ",
+        "transliteration": "Al-Batin",
+        "meaning": "Le Caché",
+        "description": "Al-Batin est le Caché dont l'essence ne peut être perçue. Il est au-delà de la compréhension humaine."
+    },
+    {
+        "id": 77,
+        "arabic": "الْوَالِي",
+        "transliteration": "Al-Wali",
+        "meaning": "Le Monarque",
+        "description": "Al-Wali est le Gouverneur qui gère toutes les affaires de la création avec perfection."
+    },
+    {
+        "id": 78,
+        "arabic": "الْمُتَعَالِي",
+        "transliteration": "Al-Muta'ali",
+        "meaning": "Le Sublime",
+        "description": "Al-Muta'ali est au-dessus de tout. Il transcende toutes les descriptions et comparaisons."
+    },
+    {
+        "id": 79,
+        "arabic": "الْبَرُّ",
+        "transliteration": "Al-Barr",
+        "meaning": "Le Bienfaisant",
+        "description": "Al-Barr est bon et généreux envers Ses créatures. Sa bonté se manifeste dans Ses innombrables bienfaits."
+    },
+    {
+        "id": 80,
+        "arabic": "التَّوَّابُ",
+        "transliteration": "At-Tawwab",
+        "meaning": "L'Accueillant au repentir",
+        "description": "At-Tawwab accepte le repentir de Ses serviteurs et les guide vers Lui. Il aime ceux qui se repentent."
+    },
+    {
+        "id": 81,
+        "arabic": "الْمُنْتَقِمُ",
+        "transliteration": "Al-Muntaqim",
+        "meaning": "Le Vengeur",
+        "description": "Al-Muntaqim punit justement les tyrans et les rebelles. Sa vengeance est pour ceux qui persistent dans le mal."
+    },
+    {
+        "id": 82,
+        "arabic": "الْعَفُوُّ",
+        "transliteration": "Al-'Afu",
+        "meaning": "L'Indulgent",
+        "description": "Al-'Afu efface les péchés et pardonne les fautes. Son pardon va au-delà de la simple couverture des péchés."
+    },
+    {
+        "id": 83,
+        "arabic": "الرَّؤُوفُ",
+        "transliteration": "Ar-Ra'uf",
+        "meaning": "Le Bienveillant",
+        "description": "Ar-Ra'uf est d'une grande tendresse envers Ses serviteurs. Sa compassion dépasse celle de toute créature."
+    },
+    {
+        "id": 84,
+        "arabic": "مَالِكُ الْمُلْكِ",
+        "transliteration": "Malik-ul-Mulk",
+        "meaning": "Le Maître du Pouvoir",
+        "description": "Malik-ul-Mulk possède le royaume absolu. Il donne et retire le pouvoir à qui Il veut."
+    },
+    {
+        "id": 85,
+        "arabic": "ذُو الْجَلاَلِ وَالإِكْرَامِ",
+        "transliteration": "Dhul-Jalal-wal-Ikram",
+        "meaning": "Le Détenteur de la Majesté et de la Générosité",
+        "description": "Ce nom combine la majesté qui inspire le respect et la générosité qui attire l'amour."
+    },
+    {
+        "id": 86,
+        "arabic": "الْمُقْسِطُ",
+        "transliteration": "Al-Muqsit",
+        "meaning": "L'Équitable",
+        "description": "Al-Muqsit établit la justice parfaite. Il traite chaque créature avec équité."
+    },
+    {
+        "id": 87,
+        "arabic": "الْجَامِعُ",
+        "transliteration": "Al-Jami'",
+        "meaning": "Le Rassembleur",
+        "description": "Al-Jami' rassemblera toutes les créatures le Jour du Jugement. Il réunit ce qui est dispersé."
+    },
+    {
+        "id": 88,
+        "arabic": "الْغَنِيُّ",
+        "transliteration": "Al-Ghani",
+        "meaning": "Le Riche",
+        "description": "Al-Ghani est riche par Lui-même et n'a besoin de rien ni de personne."
+    },
+    {
+        "id": 89,
+        "arabic": "الْمُغْنِي",
+        "transliteration": "Al-Mughni",
+        "meaning": "Celui qui enrichit",
+        "description": "Al-Mughni enrichit Ses serviteurs et les dispense du besoin des autres."
+    },
+    {
+        "id": 90,
+        "arabic": "الْمَانِعُ",
+        "transliteration": "Al-Mani'",
+        "meaning": "Celui qui empêche",
+        "description": "Al-Mani' protège et peut empêcher le mal d'atteindre Ses serviteurs selon Sa sagesse."
+    },
+    {
+        "id": 91,
+        "arabic": "الضَّارُّ",
+        "transliteration": "Ad-Darr",
+        "meaning": "Celui qui peut nuire",
+        "description": "Ad-Darr peut causer du tort à qui Il veut comme épreuve ou punition. Le mal et le bien viennent de Lui."
+    },
+    {
+        "id": 92,
+        "arabic": "النَّافِعُ",
+        "transliteration": "An-Nafi'",
+        "meaning": "Celui qui accorde le profit",
+        "description": "An-Nafi' accorde le bien et le profit à Ses serviteurs. Tout bienfait vient de Lui."
+    },
+    {
+        "id": 93,
+        "arabic": "النُّورُ",
+        "transliteration": "An-Nur",
+        "meaning": "La Lumière",
+        "description": "An-Nur est la Lumière des cieux et de la terre. Il guide les cœurs et illumine les esprits."
+    },
+    {
+        "id": 94,
+        "arabic": "الْهَادِي",
+        "transliteration": "Al-Hadi",
+        "meaning": "Le Guide",
+        "description": "Al-Hadi guide vers la vérité et le droit chemin. Il montre la voie à ceux qui cherchent."
+    },
+    {
+        "id": 95,
+        "arabic": "الْبَدِيعُ",
+        "transliteration": "Al-Badi'",
+        "meaning": "L'Inventeur",
+        "description": "Al-Badi' crée de manière originale et sans modèle préexistant. Ses créations sont uniques."
+    },
+    {
+        "id": 96,
+        "arabic": "الْبَاقِي",
+        "transliteration": "Al-Baqi",
+        "meaning": "L'Éternel",
+        "description": "Al-Baqi est permanent et éternel. Il restera après la disparition de toute chose."
+    },
+    {
+        "id": 97,
+        "arabic": "الْوَارِثُ",
+        "transliteration": "Al-Warith",
+        "meaning": "L'Héritier",
+        "description": "Al-Warith héritera de tout après la disparition des créatures. Tout Lui reviendra à la fin."
+    },
+    {
+        "id": 98,
+        "arabic": "الرَّشِيدُ",
+        "transliteration": "Ar-Rashid",
+        "meaning": "Le Droit",
+        "description": "Ar-Rashid guide avec droiture et sagesse. Ses décisions sont toujours justes et appropriées."
+    },
+    {
+        "id": 99,
+        "arabic": "الصَّبُورُ",
+        "transliteration": "As-Sabur",
+        "meaning": "Le Patient",
+        "description": "As-Sabur ne se précipite pas pour punir les pécheurs. Sa patience leur donne le temps de se repentir."
+    }
+]
